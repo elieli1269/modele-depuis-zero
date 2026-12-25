@@ -33,7 +33,7 @@ SHA-256 de `modele.pt` : `4495d6155df6f630139992e63e5c2fc7b3e7c6954d73b607984d52
 
 ## Récupérer les poids depuis GitHub
 
-`modele.pt` fait 118 Mo, au-dessus de la limite GitHub de 100 Mo par fichier : il est donc découpé en base64 dans `poids/modele.pt.b64.part-00` à `part-12`. Reconstruction :
+`modele.pt` fait 118 Mo, au-dessus de la limite GitHub de 100 Mo par fichier : il est donc découpé en base64 dans `poids/modele.pt.b64.part-00` à `part-50`. Reconstruction :
 
 ```bash
 cat poids/modele.pt.b64.part-* | base64 -d > modele.pt
