@@ -1,0 +1,446 @@
+{
+ "depuis_zero": true,
+ "aucun_poids_preentraine": true,
+ "parametres": 29512704,
+ "contexte": 384,
+ "vocab": 8000,
+ "corpus": {
+  "source": "Project Gutenberg via Gutendex, livres français domaine public",
+  "livres": [
+   {
+    "id": 78027,
+    "title": "Les enchantements de la forêt",
+    "authors": [
+     "Theuriet, André"
+    ],
+    "chars": 283937
+   },
+   {
+    "id": 62215,
+    "title": "Le Fantôme de l'Opéra",
+    "authors": [
+     "Leroux, Gaston"
+    ],
+    "chars": 607013
+   },
+   {
+    "id": 78041,
+    "title": "En pays lointain",
+    "authors": [
+     "London, Jack"
+    ],
+    "chars": 306407
+   },
+   {
+    "id": 78064,
+    "title": "Lucifer : $b roman moderne",
+    "authors": [
+     "Magre, Maurice"
+    ],
+    "chars": 379174
+   },
+   {
+    "id": 78074,
+    "title": "Chroniques de J. Froissart, tome 09/13 : $b 1377-1380 (Depuis la prise de Bergerac jusqu'à la mort de Charles V)",
+    "authors": [
+     "Froissart, Jean"
+    ],
+    "chars": 954592
+   },
+   {
+    "id": 78063,
+    "title": "Le jeune Européen",
+    "authors": [
+     "Drieu La Rochelle, Pierre"
+    ],
+    "chars": 185481
+   },
+   {
+    "id": 78069,
+    "title": "Deux générations",
+    "authors": [
+     "Tolstoy, Leo, graf"
+    ],
+    "chars": 190585
+   },
+   {
+    "id": 78021,
+    "title": "L'imposture",
+    "authors": [
+     "Bernanos, Georges"
+    ],
+    "chars": 493644
+   },
+   {
+    "id": 78101,
+    "title": "L'homme à l'Hispano : $b roman",
+    "authors": [
+     "Frondaie, Pierre"
+    ],
+    "chars": 347412
+   },
+   {
+    "id": 78036,
+    "title": "Quand le rideau s'est baissé",
+    "authors": [
+     "Mille, Pierre"
+    ],
+    "chars": 180585
+   },
+   {
+    "id": 78059,
+    "title": "L'homme tout nu",
+    "authors": [
+     "Mendès, Catulle"
+    ],
+    "chars": 301208
+   },
+   {
+    "id": 78098,
+    "title": "L'art d'aimer: ou conseils à un jeune homme qui se destine à l'amour",
+    "authors": [
+     "Mendès, Catulle"
+    ],
+    "chars": 144457
+   },
+   {
+    "id": 78080,
+    "title": "Journal de la société de 1789 - Nº II",
+    "authors": [
+     "Condorcet, Jean-Antoine-Nicolas de Caritat, marquis de",
+     "Grouvelle, Philippe-Antoine",
+     "Hassenfratz, J. H. (Jean-Henri)",
+     "Pressac de la Chagnaye, Louis-François-Dominique-Norbert"
+    ],
+    "chars": 44289
+   },
+   {
+    "id": 17489,
+    "title": "Les misérables Tome I: Fantine",
+    "authors": [
+     "Hugo, Victor"
+    ],
+    "chars": 657995
+   },
+   {
+    "id": 76412,
+    "title": "Le cas étrange du docteur Jekyll; Un logement pour la nuit",
+    "authors": [
+     "Stevenson, Robert Louis"
+    ],
+    "chars": 202244
+   },
+   {
+    "id": 2650,
+    "title": "Du côté de chez Swann",
+    "authors": [
+     "Proust, Marcel"
+    ],
+    "chars": 992973
+   },
+   {
+    "id": 17989,
+    "title": "Le comte de Monte-Cristo, Tome I",
+    "authors": [
+     "Dumas, Alexandre",
+     "Maquet, Auguste"
+    ],
+    "chars": 727359
+   },
+   {
+    "id": 2419,
+    "title": "La dame aux camélias",
+    "authors": [
+     "Dumas, Alexandre"
+    ],
+    "chars": 371824
+   },
+   {
+    "id": 13951,
+    "title": "Les trois mousquetaires",
+    "authors": [
+     "Dumas, Alexandre",
+     "Maquet, Auguste"
+    ],
+    "chars": 1322986
+   },
+   {
+    "id": 4650,
+    "title": "Candide, ou l'optimisme",
+    "authors": [
+     "Voltaire"
+    ],
+    "chars": 201314
+   },
+   {
+    "id": 14155,
+    "title": "Madame Bovary",
+    "authors": [
+     "Flaubert, Gustave"
+    ],
+    "chars": 683573
+   },
+   {
+    "id": 76540,
+    "title": "Les Mémoires d'un Parapluie",
+    "authors": [
+     "Houdetot, Elisabeth Galos, comtesse de"
+    ],
+    "chars": 134886
+   },
+   {
+    "id": 76433,
+    "title": "La marque des quatre",
+    "authors": [
+     "Doyle, Arthur Conan"
+    ],
+    "chars": 273530
+   },
+   {
+    "id": 17519,
+    "title": "Les misérables Tome V: Jean Valjean",
+    "authors": [
+     "Hugo, Victor"
+    ],
+    "chars": 625063
+   },
+   {
+    "id": 32854,
+    "title": "Arsène Lupin, gentleman-cambrioleur",
+    "authors": [
+     "Leblanc, Maurice"
+    ],
+    "chars": 335341
+   },
+   {
+    "id": 76724,
+    "title": "La chasse au météore",
+    "authors": [
+     "Verne, Jules"
+    ],
+    "chars": 428577
+   },
+   {
+    "id": 38674,
+    "title": "De la terre à la lune, trajet direct en 97 heures 20 minutes",
+    "authors": [
+     "Verne, Jules"
+    ],
+    "chars": 344795
+   },
+   {
+    "id": 5097,
+    "title": "Vingt mille Lieues Sous Les Mers — Complete",
+    "authors": [
+     "Verne, Jules"
+    ],
+    "chars": 881062
+   },
+   {
+    "id": 77086,
+    "title": "Les cœurs les plus farouches",
+    "authors": [
+     "Curwood, James Oliver"
+    ],
+    "chars": 346897
+   },
+   {
+    "id": 24850,
+    "title": "Lourdes",
+    "authors": [
+     "Zola, Émile"
+    ],
+    "chars": 1069064
+   },
+   {
+    "id": 13846,
+    "title": "Discours de la méthode",
+    "authors": [
+     "Descartes, René"
+    ],
+    "chars": 680698
+   },
+   {
+    "id": 4791,
+    "title": "Voyage au Centre de la Terre",
+    "authors": [
+     "Verne, Jules"
+    ],
+    "chars": 417542
+   },
+   {
+    "id": 25097,
+    "title": "Cités et ruines américaines: Mitla, Palenqué, Izamal, Chichen-Itza, Uxmal",
+    "authors": [
+     "Viollet-le-Duc, Eugène-Emmanuel"
+    ],
+    "chars": 723677
+   },
+   {
+    "id": 17518,
+    "title": "Les misérables Tome IV: L'idylle rue Plumet et l'épopée rue Saint-Denis",
+    "authors": [
+     "Hugo, Victor"
+    ],
+    "chars": 730719
+   },
+   {
+    "id": 6099,
+    "title": "Les Fleurs du Mal",
+    "authors": [
+     "Baudelaire, Charles"
+    ],
+    "chars": 154961
+   },
+   {
+    "id": 19657,
+    "title": "Notre-Dame de Paris",
+    "authors": [
+     "Hugo, Victor"
+    ],
+    "chars": 1046205
+   },
+   {
+    "id": 70891,
+    "title": "Notre-Dame de Paris - Tome 1",
+    "authors": [
+     "Hugo, Victor"
+    ],
+    "chars": 485958
+   },
+   {
+    "id": 14287,
+    "title": "L'île mystérieuse",
+    "authors": [
+     "Verne, Jules"
+    ],
+    "chars": 1208859
+   },
+   {
+    "id": 27573,
+    "title": "Esprit des lois: livres I à V, précédés d'une introduction de l'éditeur",
+    "authors": [
+     "Montesquieu, Charles de Secondat, baron de"
+    ],
+    "chars": 713978
+   },
+   {
+    "id": 10775,
+    "title": "Le Horla",
+    "authors": [
+     "Maupassant, Guy de"
+    ],
+    "chars": 245068
+   },
+   {
+    "id": 24766,
+    "title": "Étude Médico-Légale: Psychopathia Sexualis: avec recherches spéciales sur l'inversion sexuelle",
+    "authors": [
+     "Krafft-Ebing, R. von (Richard)"
+    ],
+    "chars": 1417008
+   },
+   {
+    "id": 17494,
+    "title": "Les misérables Tome III: Marius",
+    "authors": [
+     "Hugo, Victor"
+    ],
+    "chars": 511869
+   },
+   {
+    "id": 17493,
+    "title": "Les misérables Tome II: Cosette",
+    "authors": [
+     "Hugo, Victor"
+    ],
+    "chars": 581328
+   },
+   {
+    "id": 27018,
+    "title": "Point de lendemain",
+    "authors": [
+     "Denon, Vivant"
+    ],
+    "chars": 52392
+   },
+   {
+    "id": 798,
+    "title": "Le rouge et le noir: chronique du XIXe siècle",
+    "authors": [
+     "Stendhal"
+    ],
+    "chars": 1008081
+   },
+   {
+    "id": 5711,
+    "title": "Germinal",
+    "authors": [
+     "Zola, Émile"
+    ],
+    "chars": 1011718
+   },
+   {
+    "id": 48529,
+    "title": "Essais de Montaigne (self-édition) - Volume I",
+    "authors": [
+     "Montaigne, Michel de"
+    ],
+    "chars": 1856852
+   },
+   {
+    "id": 52006,
+    "title": "Les liaisons dangereuses: Lettres recueillies dans une Société et publiées pour l'instruction de quelques autres",
+    "authors": [
+     "Laclos, Choderlos de"
+    ],
+    "chars": 865993
+   },
+   {
+    "id": 44070,
+    "title": "Le ménagier de Paris (v. 1 & 2)",
+    "authors": [
+     "Anonymous"
+    ],
+    "chars": 1341192
+   },
+   {
+    "id": 74092,
+    "title": "Missions au Sahara, tome 1 : $b Sahara algérien",
+    "authors": [
+     "Gautier, E. F. (Emile Félix)"
+    ],
+    "chars": 901813
+   }
+  ],
+  "caracteres": 29974276,
+  "tokens_train": 8713029,
+  "tokens_val": 202594
+ },
+ "entrainement": {
+  "steps": 5411,
+  "tokens_vus": 99735552,
+  "minutes": 40.0,
+  "device": "cuda",
+  "loss_debut": 7.48093843460083,
+  "loss_fin": 3.098776848316193,
+  "val_loss": 3.802514612674713,
+  "perplexite_val": 44.813732105923165
+ },
+ "echantillons_avant": [
+  "Le matin,  serons hyp ang appel série Ned spéc moins boirelicité aisernes éprouvaitcient supp connaissez auraattendaitutes précis fier essaychose fier journaux fierernes essayault\u0000éric Deane ensuite auraernesobser crime Neduait miecientlicitéQuand aurauaitellement essay forêts Deane dormirzièmelicité Bor essay crime appel Éc!.. essaySur fierquelsuait brusquement Deane pensée laquaisysionomieysionomie!.. psych Éc accordainsièbres aura!.. langage fier brusquement remonter journauxris hés vapeurobser sexcient forêtsécriai partir crimeysionomiever remonterquels violent� qualités tas pensée langage penséequels penséejour langage voudrais remontercient ténèbresquels langage commencer essayysionomie Écmièreainsiris",
+  "Il était une fois illetyr aurez voici� semblaientillet boire pé A aimablehérrim gentil6�hér périch pé remonter gentilolier\u000f\u000fysionomieètes mordaction Aaction� quelques Étatseure muraille mensongeminence pé rien péÉtatabbé aura voisin pé gentilabbéabbé vapeur personnages rien remonterroi crime Kabbé majuait peau décembreminencecide K oiseauombres quelquesomteolier vapeurserv quelques restée remonterabbé mensongeolier reprises!--dam� Emmaorierim personnages pauvresards mensonge ténèbresablecideusion ténèbresable péhér soul rienhéroutezombresorieombres ténèbresysionomiehérolier ministre ténèbresº rampusseº Iltie soul magolier reprises ter",
+  "Paris est  apporter confiyryryrinté travailler midi midiabsence expusse midi fortune mag étrangehér pièce hyp lueur galop exp attendu.)mithofficiermith quelques bour moinshér proc fortunegens jauneoleere fortune� lamentrichaîtreardshér� gentil précauhér nég imm disent nég fortuneards fortune procenté lamentITÉtatÉtatTiens remonter disentgensº pleineSur quelques rien refl Chacunagin� hyplandorieolier rienolier immolierats étrangeSurolier reflenté� intelligence pièceSurardsº pareilsardsSurult pleine quelquesoris cours étrange quelques pleinearmesºSurolier refl mag hypSurardsentéetter gentil disentetterabbé"
+ ],
+ "echantillons_apres": [
+  "Le matin,  il le restait là près du boyau des poudres; il avait, dans le\ncourant, un peu de fièvre, qu'il avait perdu, un seul coup d'eau, sur\nl'ancre.  Les hommes montaient.  Ils avaient repris leur chemin à\nsortir, ils s'étaient arrêtés de Montsou.  Une heure s'écoula.  Une\ntrappe d'hommes avait repris les galeries, à l'ordinaire, un bruit\nde pansement de la grève; et la Maheude, qui était là",
+  "Il était une fois ondable, et sa robe de blé, il se pencha.\n\n--Aveugle! hein? dit-elle.\n\nIl se tut, se leva, puis se mit à se sentir un instant.  Elle eut un\nnouveau frémissement, il voulut se calmer.\n\n--Comment vous en avez-vous? dit-elle.\n\nElle tourna les épaules, il la prit sous les genoux.\n\n--Monsieur Favourite, cria la Maheude, en reprenant sa fille sur ses\nmains, vous savez bien qu'il",
+  "Paris est ecclésiastiques et\nroses; par orgueil, la grande ville, la ville, la ville, la guerre et la\ncourtonnière, la paix, le peuple, la guerre, le peuple, la guerre;\nl'injustice, tous les rois, sont tous les princes, sont tous à Rome:\ndes richesses, et les grands, et ces peuples de l'État, comme ils ont\ntoujours tous; et ces peuples, qui ont le plus grand nombre des\nsénateurs, sont les lois de la guerre.\n\nCHAPITRE VII"
+ ],
+ "prompts": [
+  "Le matin, ",
+  "Il était une fois ",
+  "Paris est "
+ ],
+ "seed": 42
+}
